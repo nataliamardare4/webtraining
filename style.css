@@ -529,33 +529,114 @@ button.btn-reset:hover {
 
 /* ---------- FOOTER ---------- */
 .site-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 24px 32px;
-  color: var(--text-secondary);
-  background-color: #060911;
+  margin-top: 64px;
+  background-color: var(--bg-elevated);
   border-top: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
 }
 
-.site-footer p {
-  margin-bottom: 0;
+.footer-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 40px 24px 28px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 32px;
 }
 
-.site-footer h2 {
-  font-size: 1.1rem;
+.footer-logo {
+  display: inline-block;
   font-family: var(--font-mono);
-  color: var(--accent-cyan);
-  margin-bottom: 6px;
-}
-
-.site-footer a {
+  font-size: 1.05rem;
+  font-weight: 700;
   color: var(--text-primary);
+  margin-bottom: 10px;
 }
 
-.site-footer address {
-  font-style: normal;
-  font-size: 0.95rem;
+.footer-brand p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  max-width: 340px;
+}
+
+.footer-nav h3,
+.footer-social h3 {
+  margin: 0 0 12px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--accent-cyan);
+}
+
+.footer-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-nav a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.92rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+  display: inline-block;
+}
+
+.footer-nav a:hover {
+  color: var(--accent-cyan);
+  transform: translateX(3px);
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  color: var(--text-primary);
+  background-color: rgba(148, 163, 184, 0.06);
+  border: 1px solid var(--border-subtle);
+  text-decoration: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.social-links a:hover {
+  color: var(--accent-cyan);
+  border-color: var(--border-glow);
+  background-color: rgba(0, 245, 212, 0.08);
+}
+
+.footer-bottom {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 16px 24px 24px;
+  border-top: 1px solid rgba(148, 163, 184, 0.1);
+  text-align: center;
+  font-size: 0.84rem;
+  color: #94a3b8;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+@media (max-width: 820px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
 }
 
 /* ---------- PERFEZIONAMENTO FORM ISCRIZIONE ---------- */
