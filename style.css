@@ -89,6 +89,24 @@ blockquote footer {
   margin-top: 6px;
 }
 
+.footer-contact-link {
+  color: var(--text-secondary);
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(148, 163, 184, 0.35);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.footer-contact-link:hover {
+  color: var(--accent-cyan);
+  border-bottom-color: var(--accent-cyan);
+}
+
+.footer-contact-link:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
 /* ---------- HEADER E NAVBAR (flexbox + sticky) ---------- */
 .site-header {
   position: sticky;
