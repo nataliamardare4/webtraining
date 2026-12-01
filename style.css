@@ -398,19 +398,12 @@ input[type="date"] {
   color-scheme: dark;
 }
 
-fieldset p {
-  margin-top: 14px;
-  margin-bottom: 4px;
-  color: var(--text-primary);
-  font-weight: 500;
-}
-
-fieldset .choice + .choice {
-  margin-top: 6px;
-}
-
-fieldset .choice:last-child {
-  margin-top: 16px;
+fieldset {
+  padding: 20px 24px;
+  margin-bottom: 22px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-glow);
+  border-radius: 12px;
 }
 
 legend {
@@ -423,6 +416,13 @@ legend {
 label {
   display: block;
   margin: 14px 0 6px;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+fieldset p {
+  margin-top: 14px;
+  margin-bottom: 6px;
   color: var(--text-primary);
   font-weight: 500;
 }
@@ -449,6 +449,7 @@ textarea {
 
 .choice input {
   width: auto;
+  flex-shrink: 0;
   accent-color: var(--accent-cyan);
 }
 
@@ -456,6 +457,13 @@ textarea {
   margin: 0;
   font-weight: normal;
   color: var(--text-secondary);
+  cursor: pointer;
+}
+
+fieldset .choice:last-child {
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
 }
 
 input:focus,
@@ -482,15 +490,16 @@ button:hover {
   filter: brightness(1.1);
 }
 
-.btn-reset {
+button.btn-reset {
   background: transparent;
   color: var(--text-secondary);
   border: 1px solid #475569;
 }
 
-.btn-reset:hover {
+button.btn-reset:hover {
   background-color: rgba(255, 255, 255, 0.08);
   color: var(--text-primary);
+  filter: none;
 }
 
 /* ---------- FOOTER ---------- */
