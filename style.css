@@ -747,16 +747,6 @@ button.btn-reset:hover {
   }
 }
 
-@media (max-width: 600px) {
-  .footer-container {
-    grid-template-columns: 1fr;
-    gap: 26px;
-  }
-
-  .social-links {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
 /* ---------- PERFEZIONAMENTO FORM ISCRIZIONE ---------- */
 form {
   width: 100%;
@@ -964,7 +954,6 @@ textarea:required {
 blockquote {
   box-shadow: 0 8px 24px rgba(0, 245, 212, 0.08);
 }
-
 /* ---------- MENU HAMBURGER (SOLO HTML + CSS) ---------- */
 .nav-toggle {
   display: none;
@@ -1004,17 +993,69 @@ blockquote {
   outline-offset: 2px;
 }
 
+/* ---------- RESPONSIVENESS TABLET ---------- */
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin: 28px auto;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero {
+    padding: 56px 18px;
+  }
+
+  h1 {
+    font-size: 2.1rem;
+  }
+}
+
+/* ---------- RESPONSIVENESS MOBILE (UNICO BLOCCO SENZA CONFLITTI) ---------- */
 @media (max-width: 600px) {
+  html,
+  body {
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body {
+    background-attachment: scroll;
+    text-rendering: optimizeSpeed;
+  }
+
+  a,
+  button,
+  label,
+  input,
+  select,
+  textarea {
+    touch-action: manipulation;
+  }
+
   .site-header {
-    flex-wrap: wrap;
+    display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    flex-wrap: wrap;
     align-items: center;
-    padding: 14px 18px;
+    justify-content: space-between;
+    padding: 12px 16px;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background-color: rgba(9, 13, 22, 0.96);
+  }
+
+  .brand-lockup {
+    margin-right: auto;
   }
 
   .hamburger {
     display: flex;
+    margin-left: auto;
+    flex-shrink: 0;
   }
 
   .site-header nav {
@@ -1054,75 +1095,6 @@ blockquote {
     padding: 9px 14px;
   }
 
-  /* ---------- FOOTER TUTTO CENTRATO SU MOBILE ---------- */
-  .site-footer,
-  .footer-container,
-  .footer-brand,
-  .footer-nav,
-  .footer-social,
-  .footer-bottom {
-    text-align: center;
-  }
-
-  .footer-container {
-    grid-template-columns: 1fr;
-    justify-items: center;
-    gap: 28px;
-  }
-
-  .footer-brand p {
-    margin: 0 auto;
-  }
-
-  .footer-nav ul {
-    align-items: center;
-  }
-
-  .footer-nav a:hover {
-    transform: none;
-  }
-
-  .social-links {
-    grid-template-columns: 1fr;
-    max-width: 260px;
-    margin: 0 auto;
-  }
-}
-
-/* ---------- RESPONSIVENESS ---------- */
-@media (max-width: 900px) {
-  .layout {
-    grid-template-columns: 1fr;
-    gap: 24px;
-    margin: 28px auto;
-  }
-
-  .cards {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .hero {
-    padding: 56px 18px;
-  }
-
-  h1 {
-    font-size: 2.1rem;
-  }
-}
-
-@media (max-width: 600px) {
-  .site-header {
-    flex-direction: column;
-    gap: 12px;
-    padding: 14px 16px;
-  }
-
-  .nav-list {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-  }
-
   .hero {
     padding: 44px 14px;
   }
@@ -1152,6 +1124,14 @@ blockquote {
     margin: 20px auto;
   }
 
+  aside,
+  .card,
+  fieldset,
+  blockquote {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
   aside {
     padding: 18px;
   }
@@ -1166,8 +1146,52 @@ blockquote {
     -webkit-overflow-scrolling: touch;
   }
 
-  /* Su iOS background-attachment: fixed può causare scatti o zoom indesiderati */
-  body {
-    background-attachment: scroll;
+  .site-footer,
+  .footer-container,
+  .footer-brand,
+  .footer-nav,
+  .footer-social,
+  .footer-bottom {
+    text-align: center;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 26px;
+    padding: 36px 18px 24px;
+  }
+
+  .footer-brand p {
+    margin: 0 auto;
+  }
+
+  .footer-nav ul {
+    align-items: center;
+  }
+
+  .social-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(120px, 1fr));
+    gap: 10px;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .social-links a {
+    justify-content: center;
+    width: 100%;
+    padding: 9px 12px;
+    gap: 8px;
+  }
+
+  .social-links a svg {
+    flex-shrink: 0;
+  }
+
+  .social-links a:hover,
+  .footer-nav a:hover {
+    transform: none;
   }
 }
