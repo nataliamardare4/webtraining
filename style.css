@@ -394,112 +394,37 @@ form {
   max-width: 650px;
 }
 
-input[type="date"] {
-  color-scheme: dark;
-}
-
 fieldset {
-  padding: 20px 24px;
-  margin-bottom: 22px;
+  padding: 26px 32px;
+  margin-bottom: 28px;
   background-color: var(--bg-surface);
-  border: 1px solid var(--border-glow);
-  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
 
 legend {
-  padding: 0 10px;
+  padding: 4px 12px;
   font-family: var(--font-mono);
-  font-weight: bold;
+  font-size: 0.95rem;
+  font-weight: 600;
   color: var(--accent-cyan);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
 }
 
 label {
   display: block;
-  margin: 14px 0 6px;
-  color: var(--text-primary);
+  margin: 18px 0 6px;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
   font-weight: 500;
 }
 
-fieldset p {
-  margin-top: 14px;
-  margin-bottom: 6px;
-  color: var(--text-primary);
-  font-weight: 500;
-}
-
-input,
-select,
-textarea {
-  width: 100%;
-  padding: 10px 12px;
-  font-size: 1rem;
-  font-family: var(--font-sans);
-  color: var(--text-primary);
-  background-color: #090d16;
-  border: 1px solid #334155;
-  border-radius: 6px;
-}
-
-.choice {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+/* Toglie il margine extra sopra alla primissima label dentro ogni fieldset */
+fieldset legend + label {
   margin-top: 8px;
-}
-
-.choice input {
-  width: auto;
-  flex-shrink: 0;
-  accent-color: var(--accent-cyan);
-}
-
-.choice label {
-  margin: 0;
-  font-weight: normal;
-  color: var(--text-secondary);
-  cursor: pointer;
-}
-
-fieldset .choice:last-child {
-  margin-top: 18px;
-  padding-top: 12px;
-  border-top: 1px solid var(--border-subtle);
-}
-
-input:focus,
-select:focus,
-textarea:focus {
-  outline: none;
-  border-color: var(--accent-cyan);
-  box-shadow: 0 0 0 2px rgba(0, 245, 212, 0.2);
-}
-
-button {
-  padding: 12px 24px;
-  font-size: 1rem;
-  font-weight: bold;
-  color: #090d16;
-  background: linear-gradient(135deg, var(--accent-cyan), var(--accent-blue));
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  margin-right: 10px;
-}
-
-button:hover {
-  filter: brightness(1.1);
-}
-
-button.btn-reset {
-  background: transparent;
-  color: var(--text-secondary);
-  border: 1px solid #475569;
-}
-
-button.btn-reset:hover {
-  background-color: rgba(255, 255, 255, 0.08);
-  color: var(--text-primary);
-  filter: none;
 }
 
 /* ---------- FOOTER ---------- */
