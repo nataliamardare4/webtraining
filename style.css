@@ -1,14 +1,14 @@
 /* ---------- RESET & VARIABILI TECH ---------- */
 :root {
-  --bg-main: #090d16;
-  --bg-surface: rgba(17, 25, 40, 0.78);
-  --bg-elevated: #0f172a;
+  --bg-main: #111827;
+  --bg-surface: rgba(30, 41, 59, 0.78);
+  --bg-elevated: #1e293b;
   --text-primary: #f1f5f9;
-  --text-secondary: #94a3b8;
+  --text-secondary: #cbd5e1;
   --accent-cyan: #00f5d4;
   --accent-blue: #00bbf9;
   --accent-purple: #7b2cbf;
-  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-subtle: rgba(148, 163, 184, 0.2);
   --border-glow: rgba(0, 245, 212, 0.35);
   --font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
   --font-mono: 'Consolas', 'Courier New', monospace;
