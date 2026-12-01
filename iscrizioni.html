@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebTraining | Iscrizioni</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="index.html" class="logo">&lt;Web<span>Training</span>/&gt;</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="corsi.html">Corsi</a></li>
+          <li><a href="iscrizioni.html" class="active">Iscrizioni</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <span class="badge">// ADMISSION FORM</span>
+      <h1>Iscriviti a WebTraining</h1>
+      <p class="lead">
+        Compila il modulo per riservare il tuo posto o richiedere un colloquio
+        orientativo con il team didattico.
+      </p>
+
+      <div class="form-container">
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="nome">Nome e Cognome *</label>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              placeholder="Es. Giulia Bianchi"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Indirizzo Email *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="nome@esempio.it"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="corso">Seleziona il Corso *</label>
+            <select id="corso" name="corso" required>
+              <option value="" disabled selected>
+                -- Scegli un percorso --
+              </option>
+              <option value="web-dev">Modern Web Development (120h)</option>
+              <option value="python-fullstack">
+                Python Full Stack &amp; API (240h)
+              </option>
+              <option value="data-ai">
+                Data Analytics &amp; AI Tools (160h)
+              </option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="modalita">Modalità di frequenza</label>
+            <select id="modalita" name="modalita">
+              <option value="serale">Live Serale (19:00 - 21:30)</option>
+              <option value="diurno">Full-Time Diurno (09:30 - 13:30)</option>
+              <option value="weekend">Weekend Intensive</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="note"
+              >Esperienza pregressa o obiettivi (opzionale)</label
+            >
+            <textarea
+              id="note"
+              name="note"
+              rows="4"
+              placeholder="Raccontaci brevemente il tuo background..."
+            ></textarea>
+          </div>
+
+          <div class="checkbox-group">
+            <input type="checkbox" id="privacy" name="privacy" required />
+            <label for="privacy" style="margin: 0"
+              >Accetto l'informativa sulla privacy e il trattamento dei dati
+              *</label
+            >
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%">
+            Invia Candidatura
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 WebTraining Academy — Tutti i diritti riservati.</p>
+    </footer>
+  </body>
+</html>
