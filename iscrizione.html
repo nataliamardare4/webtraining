@@ -143,5 +143,21 @@
 
       <p>&copy; 2026 Web Training. Tutti i diritti riservati.</p>
     </footer>
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      const corsoParam = params.get("corso");
+
+      if (corsoParam) {
+        const selectCorso = document.getElementById("corso");
+        if (selectCorso) {
+          const opzioneValida = Array.from(selectCorso.options).some(
+            (opt) => opt.value === corsoParam.toLowerCase(),
+          );
+          if (opzioneValida) {
+            selectCorso.value = corsoParam.toLowerCase();
+          }
+        }
+      }
+    </script>
   </body>
 </html>
