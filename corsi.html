@@ -3,106 +3,128 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>WebTraining | Catalogo Corsi</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <title>Corsi | Web Training</title>
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <header>
-      <nav class="navbar">
-        <a href="index.html" class="logo">&lt;Web<span>Training</span>/&gt;</a>
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="corsi.html" class="active">Corsi</a></li>
-          <li><a href="iscrizioni.html">Iscrizioni</a></li>
+    <header class="site-header">
+      <a href="./index.html" class="logo">&lt;Web Training/&gt;</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./corsi.html" class="active">Corsi</a></li>
+          <li><a href="./iscrizione.html">Iscrizione</a></li>
         </ul>
       </nav>
     </header>
 
-    <main>
-      <span class="badge">// CATALOGO 2026</span>
-      <h1>I nostri percorsi formativi</h1>
-      <p class="lead">
-        Scegli il percorso verticale adatto al tuo obiettivo professionale.
-        Tutti i corsi includono attestato finale e portfolio GitHub.
-      </p>
+    <section class="page-hero">
+      <h1>Catalogo Corsi 2026</h1>
+      <p>Scegli il modulo adatto al tuo livello e inizia a programmare.</p>
+    </section>
 
-      <section class="grid-3">
-        <article class="card">
-          <div>
-            <div class="card-tag">FRONTEND &amp; UI</div>
-            <h3>Modern Web Development</h3>
-            <p>
-              HTML5 semantico, CSS3 avanzato (Flexbox, Grid, animazioni),
-              JavaScript ES6+ e deploy continuo.
-            </p>
-          </div>
-          <div>
-            <div class="card-meta">
-              <span>Durata: 120 ore</span>
-              <span>Livello: Base</span>
-            </div>
-            <br />
-            <a
-              href="iscrizioni.html"
-              class="btn btn-primary"
-              style="width: 100%; text-align: center"
-              >Prenota posto</a
-            >
-          </div>
-        </article>
+    <div class="layout">
+      <main>
+        <section>
+          <header>
+            <h2>Offerta formativa</h2>
+            <em>Tutti i corsi includono esercitazioni pratiche su GitHub.</em>
+          </header>
 
-        <article class="card">
-          <div>
-            <div class="card-tag">BACKEND &amp; SYSTEMS</div>
-            <h3>Python Full Stack &amp; API</h3>
-            <p>
-              Programmazione ad oggetti, database SQL, sviluppo REST API,
-              sicurezza e architettura software.
-            </p>
-          </div>
-          <div>
-            <div class="card-meta">
-              <span>Durata: 240 ore</span>
-              <span>Livello: Intermedio</span>
-            </div>
-            <br />
-            <a
-              href="iscrizioni.html"
-              class="btn btn-primary"
-              style="width: 100%; text-align: center"
-              >Prenota posto</a
-            >
-          </div>
-        </article>
+          <table>
+            <caption>
+              Calendario e disponibilità sessione 2026
+            </caption>
+            <thead>
+              <tr>
+                <th>Corso</th>
+                <th>Livello</th>
+                <th>Ore</th>
+                <th>Costo</th>
+                <th>Iscrizione</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>HTML5 &amp; CSS3 Moderno</td>
+                <td>Base</td>
+                <td>40</td>
+                <td>250 &euro;</td>
+                <td>
+                  <a href="./iscrizione.html" class="btn-small">Iscriviti</a>
+                </td>
+              </tr>
+              <tr>
+                <td>JavaScript Interattivo</td>
+                <td>Intermedio</td>
+                <td>60</td>
+                <td>350 &euro;</td>
+                <td>
+                  <a href="./iscrizione.html" class="btn-small">Iscriviti</a>
+                </td>
+              </tr>
+              <tr>
+                <td>Python con Flask</td>
+                <td>Intermedio</td>
+                <td>80</td>
+                <td>450 &euro;</td>
+                <td>
+                  <a href="./iscrizione.html" class="btn-small">Iscriviti</a>
+                </td>
+              </tr>
+              <tr>
+                <td>React &amp; Frontend Architecture</td>
+                <td>Avanzato</td>
+                <td>60</td>
+                <td>400 &euro;</td>
+                <td>
+                  <button type="button" class="btn-small" disabled>
+                    Esaurito
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Percorso Full Stack Completo</td>
+                <td>240 ore</td>
+                <td>1.200 &euro;</td>
+                <td>
+                  <a href="./iscrizione.html" class="btn-small">Pacchetto</a>
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </section>
+      </main>
 
-        <article class="card">
-          <div>
-            <div class="card-tag">DATA &amp; AI</div>
-            <h3>Data Analytics &amp; AI Tools</h3>
-            <p>
-              Analisi esplorativa, SQL avanzato, pipeline dati e integrazione di
-              modelli AI nei flussi aziendali.
-            </p>
-          </div>
-          <div>
-            <div class="card-meta">
-              <span>Durata: 160 ore</span>
-              <span>Livello: Tutti</span>
-            </div>
-            <br />
-            <a
-              href="iscrizioni.html"
-              class="btn btn-primary"
-              style="width: 100%; text-align: center"
-              >Prenota posto</a
-            >
-          </div>
-        </article>
+      <aside>
+        <h2>Info rapide</h2>
+        <ul>
+          <li><a href="./iscrizione.html">Richiedi colloquio</a></li>
+          <li><a href="./index.html">Torna alla Home</a></li>
+        </ul>
+
+        <h2>Requisiti</h2>
+        <dl>
+          <dt>PC / Laptop</dt>
+          <dd>Windows, macOS o Linux con VS Code installato.</dd>
+          <dt>Git &amp; GitHub</dt>
+          <dd>Account gratuito per consegnare gli esercizi.</dd>
+        </dl>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <section>
+        <h2>Contatti</h2>
+        <address>
+          Via Esempio 1, 00100 Roma<br />
+          <a href="mailto:info@example.com">info@example.com</a><br />
+          <a href="tel:+390612345678">06 1234 5678</a>
+        </address>
       </section>
-    </main>
-
-    <footer>
-      <p>&copy; 2026 WebTraining Academy — Tutti i diritti riservati.</p>
+      <p>&copy; 2026 Web Training. Tutti i diritti riservati.</p>
     </footer>
   </body>
 </html>

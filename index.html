@@ -3,99 +3,119 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>WebTraining | Academy Sviluppo & Tech</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <title>Home page | Web Training</title>
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <header>
-      <nav class="navbar">
-        <a href="index.html" class="logo">&lt;Web<span>Training</span>/&gt;</a>
-        <ul class="nav-links">
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="corsi.html">Corsi</a></li>
-          <li><a href="iscrizioni.html">Iscrizioni</a></li>
+    <header class="site-header">
+      <a href="./index.html" class="logo">&lt;Web Training/&gt;</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="./index.html" class="active">Home</a></li>
+          <li><a href="./corsi.html">Corsi</a></li>
+          <li><a href="./iscrizione.html">Iscrizione</a></li>
         </ul>
       </nav>
     </header>
 
-    <main>
-      <section class="hero">
-        <div>
-          <span class="badge">// NEXT-GEN TECH ACADEMY</span>
-          <h1>Costruisci il tuo futuro nel codice e nei dati.</h1>
-          <p class="lead">
-            Percorsi pratici intensivi su sviluppo Full Stack, Python, AI
-            Engineering e Data Analytics. Impara costruendo progetti reali
-            pronti per il mercato del lavoro.
-          </p>
-          <div>
-            <a href="corsi.html" class="btn btn-primary">Esplora i Corsi</a>
-            <a href="iscrizioni.html" class="btn btn-outline">Iscriviti Ora</a>
-          </div>
-        </div>
+    <section class="hero">
+      <h1>Impara a creare siti web</h1>
+      <p>
+        Dai primi passi con HTML e CSS fino ai framework moderni, con corsi
+        pratici e guidati passo dopo passo.
+      </p>
+      <div class="hero-buttons">
+        <a href="./iscrizione.html" class="btn">Iscriviti ora</a>
+        <a href="./corsi.html" class="btn btn-secondary">Vedi i corsi</a>
+      </div>
+    </section>
 
-        <div class="terminal-box">
-          <div class="terminal-header">
-            <span class="dot red"></span>
-            <span class="dot yellow"></span>
-            <span class="dot green"></span>
-          </div>
-          <div class="code-line">
-            <span class="code-accent">$</span> git clone
-            https://webtraining.dev/career.git
-          </div>
-          <div class="code-line">
-            <span class="code-purple">Compiling skills:</span> HTML5, CSS3,
-            Python, SQL...
-          </div>
-          <div class="code-line">
-            <span class="code-accent">Status:</span> 100% Project-Based Learning
-          </div>
-          <div class="code-line">
-            <span class="code-accent">Next cohort:</span> Posti disponibili [OK]
-          </div>
-        </div>
-      </section>
+    <div class="layout">
+      <main>
+        <section>
+          <header>
+            <h2>Perché scegliere Web Training</h2>
+            <em>Un percorso pensato per chi parte da zero.</em>
+          </header>
 
+          <div class="cards">
+            <article class="card">
+              <h3>Pratica</h3>
+              <p>Ogni lezione finisce con un esercizio da svolgere.</p>
+            </article>
+
+            <article class="card">
+              <h3>Graduale</h3>
+              <p>
+                Si parte dalle basi e si aggiungono strumenti uno alla volta.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Completo</h3>
+              <p>Dal frontend al backend, per diventare full stack.</p>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <header>
+            <h2>Il percorso consigliato</h2>
+          </header>
+          <ol>
+            <li>HTML e CSS: struttura e stile di una pagina</li>
+            <li>JavaScript: rendere la pagina interattiva</li>
+            <li>Python con Flask: costruire il backend</li>
+            <li>React: interfacce moderne a componenti</li>
+          </ol>
+        </section>
+
+        <section>
+          <header>
+            <h2>Dicono di noi</h2>
+          </header>
+          <blockquote>
+            <p>Finalmente un corso che spiega il perché, non solo il come.</p>
+            <footer>Anna, ex studentessa</footer>
+          </blockquote>
+        </section>
+      </main>
+
+      <aside>
+        <h2>Link utili</h2>
+        <ul>
+          <li><a href="./corsi.html">Elenco dei corsi</a></li>
+          <li><a href="./iscrizione.html">Modulo di iscrizione</a></li>
+          <li>
+            <a
+              href="https://developer.mozilla.org/it/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >MDN Web Docs</a
+            >
+          </li>
+        </ul>
+
+        <h2>Glossario</h2>
+        <dl>
+          <dt>HTML</dt>
+          <dd>Il linguaggio che descrive la struttura di una pagina.</dd>
+          <dt>CSS</dt>
+          <dd>Il linguaggio che ne definisce lo stile.</dd>
+        </dl>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
       <section>
-        <h2>Perché scegliere WebTraining</h2>
-        <div class="grid-3">
-          <article class="card">
-            <div>
-              <div class="card-tag">01 // HANDS-ON</div>
-              <h3>Zero fuffa, solo codice</h3>
-              <p>
-                Ogni modulo termina con un progetto reale pubblicato su GitHub e
-                revisionato da mentor senior.
-              </p>
-            </div>
-          </article>
-          <article class="card">
-            <div>
-              <div class="card-tag">02 // STACK MODERNO</div>
-              <h3>Tecnologie richieste</h3>
-              <p>
-                Programmi aggiornati agli standard attuali: dal Web moderno al
-                Data Engineering e AI applicata.
-              </p>
-            </div>
-          </article>
-          <article class="card">
-            <div>
-              <div class="card-tag">03 // LIVE & MENTORING</div>
-              <h3>Supporto continuo</h3>
-              <p>
-                Sessioni live interattive, code review personalizzate e
-                preparazione tecnica ai colloqui.
-              </p>
-            </div>
-          </article>
-        </div>
+        <h2>Contatti</h2>
+        <address>
+          Via Esempio 1, 00100 Roma<br />
+          <a href="mailto:info@example.com">info@example.com</a><br />
+          <a href="tel:+390612345678">06 1234 5678</a>
+        </address>
       </section>
-    </main>
-
-    <footer>
-      <p>&copy; 2026 WebTraining Academy — Tutti i diritti riservati.</p>
+      <p>&copy; 2026 Web Training. Tutti i diritti riservati.</p>
     </footer>
   </body>
 </html>

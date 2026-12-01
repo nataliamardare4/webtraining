@@ -3,107 +3,144 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>WebTraining | Iscrizioni</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <title>Iscrizione | Web Training</title>
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <header>
-      <nav class="navbar">
-        <a href="index.html" class="logo">&lt;Web<span>Training</span>/&gt;</a>
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="corsi.html">Corsi</a></li>
-          <li><a href="iscrizioni.html" class="active">Iscrizioni</a></li>
+    <header class="site-header">
+      <a href="./index.html" class="logo">&lt;Web Training/&gt;</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./corsi.html">Corsi</a></li>
+          <li><a href="./iscrizione.html" class="active">Iscrizione</a></li>
         </ul>
       </nav>
     </header>
 
-    <main>
-      <span class="badge">// ADMISSION FORM</span>
-      <h1>Iscriviti a WebTraining</h1>
-      <p class="lead">
-        Compila il modulo per riservare il tuo posto o richiedere un colloquio
-        orientativo con il team didattico.
-      </p>
+    <section class="page-hero">
+      <h1>Modulo di Iscrizione</h1>
+      <p>Compila i campi per riservare il tuo posto in aula virtuale.</p>
+    </section>
 
-      <div class="form-container">
-        <form action="#" method="post">
-          <div class="form-group">
-            <label for="nome">Nome e Cognome *</label>
-            <input
-              type="text"
-              id="nome"
-              name="nome"
-              placeholder="Es. Giulia Bianchi"
-              required
-            />
-          </div>
+    <div class="layout">
+      <main>
+        <section>
+          <form action="#" method="post">
+            <fieldset>
+              <legend>Dati personali</legend>
 
-          <div class="form-group">
-            <label for="email">Indirizzo Email *</label>
-            <input
-              type="email"
-              id="email"
-              name="email"
-              placeholder="nome@esempio.it"
-              required
-            />
-          </div>
+              <label for="nome">Nome e Cognome *</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Es. Mario Rossi"
+                required
+              />
 
-          <div class="form-group">
-            <label for="corso">Seleziona il Corso *</label>
-            <select id="corso" name="corso" required>
-              <option value="" disabled selected>
-                -- Scegli un percorso --
-              </option>
-              <option value="web-dev">Modern Web Development (120h)</option>
-              <option value="python-fullstack">
-                Python Full Stack &amp; API (240h)
-              </option>
-              <option value="data-ai">
-                Data Analytics &amp; AI Tools (160h)
-              </option>
-            </select>
-          </div>
+              <label for="email">Email *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="mario@example.com"
+                required
+              />
 
-          <div class="form-group">
-            <label for="modalita">Modalità di frequenza</label>
-            <select id="modalita" name="modalita">
-              <option value="serale">Live Serale (19:00 - 21:30)</option>
-              <option value="diurno">Full-Time Diurno (09:30 - 13:30)</option>
-              <option value="weekend">Weekend Intensive</option>
-            </select>
-          </div>
+              <label for="telefono">Telefono</label>
+              <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                placeholder="+39 333 1234567"
+              />
+            </fieldset>
 
-          <div class="form-group">
-            <label for="note"
-              >Esperienza pregressa o obiettivi (opzionale)</label
-            >
-            <textarea
-              id="note"
-              name="note"
-              rows="4"
-              placeholder="Raccontaci brevemente il tuo background..."
-            ></textarea>
-          </div>
+            <fieldset>
+              <legend>Scelta del percorso</legend>
 
-          <div class="checkbox-group">
-            <input type="checkbox" id="privacy" name="privacy" required />
-            <label for="privacy" style="margin: 0"
-              >Accetto l'informativa sulla privacy e il trattamento dei dati
-              *</label
-            >
-          </div>
+              <label for="corso">Corso desiderato *</label>
+              <select id="corso" name="corso" required>
+                <option value="" disabled selected>
+                  -- Seleziona un corso --
+                </option>
+                <option value="html-css">HTML5 &amp; CSS3 Moderno</option>
+                <option value="javascript">JavaScript Interattivo</option>
+                <option value="python-flask">Python con Flask</option>
+                <option value="fullstack">Percorso Full Stack Completo</option>
+              </select>
 
-          <button type="submit" class="btn btn-primary" style="width: 100%">
-            Invia Candidatura
-          </button>
-        </form>
-      </div>
-    </main>
+              <label>Modalità preferita</label>
+              <div class="choice">
+                <input
+                  type="radio"
+                  id="serale"
+                  name="modalita"
+                  value="serale"
+                  checked
+                />
+                <label for="serale">Corso Serale (19:00 - 21:30)</label>
+              </div>
+              <div class="choice">
+                <input
+                  type="radio"
+                  id="weekend"
+                  name="modalita"
+                  value="weekend"
+                />
+                <label for="weekend">Weekend Intensive</label>
+              </div>
 
-    <footer>
-      <p>&copy; 2026 WebTraining Academy — Tutti i diritti riservati.</p>
+              <label for="note">Note o esperienza pregressa</label>
+              <textarea
+                id="note"
+                name="note"
+                rows="4"
+                placeholder="Scrivi qui eventuali domande..."
+              ></textarea>
+
+              <div class="choice" style="margin-top: 14px">
+                <input type="checkbox" id="privacy" name="privacy" required />
+                <label for="privacy"
+                  >Accetto l'informativa sulla privacy *</label
+                >
+              </div>
+            </fieldset>
+
+            <button type="submit">Invia iscrizione</button>
+            <button type="reset" class="btn-reset">Cancella campi</button>
+          </form>
+        </section>
+      </main>
+
+      <aside>
+        <h2>Serve aiuto?</h2>
+        <ul>
+          <li><a href="./corsi.html">Confronta i corsi</a></li>
+          <li><a href="mailto:info@example.com">Scrivici una email</a></li>
+        </ul>
+
+        <h2>FAQ</h2>
+        <dl>
+          <dt>Serve esperienza?</dt>
+          <dd>No, il modulo HTML &amp; CSS parte completamente da zero.</dd>
+          <dt>Rilasciate attestato?</dt>
+          <dd>Sì, al completamento dei progetti pratici su GitHub.</dd>
+        </dl>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <section>
+        <h2>Contatti</h2>
+        <address>
+          Via Esempio 1, 00100 Roma<br />
+          <a href="mailto:info@example.com">info@example.com</a><br />
+          <a href="tel:+390612345678">06 1234 5678</a>
+        </address>
+      </section>
+      <p>&copy; 2026 Web Training. Tutti i diritti riservati.</p>
     </footer>
   </body>
 </html>
