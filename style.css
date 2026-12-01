@@ -560,6 +560,10 @@ button.btn-reset:hover {
   margin-bottom: 12px;
 }
 
+.footer-logo-accent {
+  color: var(--accent-cyan);
+}
+
 .footer-brand p {
   margin: 0;
   font-size: 0.9rem;
@@ -592,12 +596,29 @@ button.btn-reset:hover {
   text-decoration: none;
   font-size: 0.92rem;
   display: inline-block;
+  border-radius: 4px;
   transition: color 0.2s ease, transform 0.2s ease;
 }
 
 .footer-nav a:hover {
   color: var(--accent-cyan);
   transform: translateX(4px);
+}
+
+.footer-nav a.is-active {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.footer-nav a.is-active::before {
+  content: "› ";
+  color: var(--accent-cyan);
+}
+
+.footer-nav a:focus-visible,
+.social-links a:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 2px;
 }
 
 /* 3 pulsanti per riga su desktop */
@@ -635,21 +656,19 @@ button.btn-reset:hover {
   transform: translateY(-1px);
 }
 
+/* Linea divisoria a larghezza piena con contenuto centrato */
 .footer-bottom {
-  max-width: 1140px;
-  margin: 0 auto;
-  padding: 18px 24px 26px;
+  width: 100%;
   border-top: 1px solid rgba(148, 163, 184, 0.14);
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  padding: 18px 24px 26px;
   text-align: center;
   font-size: 0.84rem;
   color: #94a3b8;
 }
 
 .footer-bottom p {
-  margin: 0;
+  max-width: 1140px;
+  margin: 0 auto;
 }
 
 @media (max-width: 900px) {
@@ -672,7 +691,6 @@ button.btn-reset:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-
 /* ---------- PERFEZIONAMENTO FORM ISCRIZIONE ---------- */
 form {
   width: 100%;
