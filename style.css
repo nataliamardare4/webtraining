@@ -40,7 +40,8 @@ h1 {
   line-height: 1.2;
   background: linear-gradient(90deg, #ffffff, var(--accent-cyan));
   -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
 }
 
 h2 {
