@@ -394,12 +394,23 @@ form {
   max-width: 650px;
 }
 
-fieldset {
-  padding: 20px 24px;
-  margin-bottom: 22px;
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-glow);
-  border-radius: 12px;
+input[type="date"] {
+  color-scheme: dark;
+}
+
+fieldset p {
+  margin-top: 14px;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+fieldset .choice + .choice {
+  margin-top: 6px;
+}
+
+fieldset .choice:last-child {
+  margin-top: 16px;
 }
 
 legend {
