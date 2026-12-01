@@ -9,6 +9,7 @@
   <body>
     <header class="site-header">
       <a href="./index.html" class="logo">&lt;Web Training/&gt;</a>
+
       <nav>
         <ul class="nav-list">
           <li><a href="./index.html">Home</a></li>
@@ -19,111 +20,217 @@
     </header>
 
     <section class="page-hero">
-      <h1>Catalogo Corsi 2026</h1>
-      <p>Scegli il modulo adatto al tuo livello e inizia a programmare.</p>
+      <h1>I nostri corsi</h1>
+      <p>Scegli il corso che ti interessa e iscriviti con un click.</p>
     </section>
 
     <div class="layout">
       <main>
-        <section>
+        <section id="tabella">
           <header>
-            <h2>Offerta formativa</h2>
-            <em>Tutti i corsi includono esercitazioni pratiche su GitHub.</em>
+            <h2>Catalogo corsi</h2>
           </header>
 
           <table>
             <caption>
-              Calendario e disponibilità sessione 2026
+              Elenco dei corsi disponibili e posti ancora liberi
             </caption>
+
             <thead>
               <tr>
-                <th>Corso</th>
-                <th>Livello</th>
-                <th>Ore</th>
-                <th>Costo</th>
-                <th>Iscrizione</th>
+                <th scope="col">Corso</th>
+                <th scope="col">Area</th>
+                <th scope="col">Livello</th>
+                <th scope="col">Posti liberi</th>
+                <th scope="col">Iscrizione</th>
               </tr>
             </thead>
+
             <tbody>
               <tr>
-                <td>HTML5 &amp; CSS3 Moderno</td>
+                <th scope="row">Python</th>
+                <td>Backend</td>
                 <td>Base</td>
-                <td>40</td>
-                <td>250 &euro;</td>
+                <td>8</td>
                 <td>
-                  <a href="./iscrizione.html" class="btn-small">Iscriviti</a>
+                  <a href="./iscrizione.html?corso=python" class="btn-small"
+                    >Iscriviti</a
+                  >
                 </td>
               </tr>
               <tr>
-                <td>JavaScript Interattivo</td>
+                <th scope="row">Flask</th>
+                <td>Backend</td>
                 <td>Intermedio</td>
-                <td>60</td>
-                <td>350 &euro;</td>
+                <td>5</td>
                 <td>
-                  <a href="./iscrizione.html" class="btn-small">Iscriviti</a>
+                  <a href="./iscrizione.html?corso=flask" class="btn-small"
+                    >Iscriviti</a
+                  >
                 </td>
               </tr>
               <tr>
-                <td>Python con Flask</td>
-                <td>Intermedio</td>
-                <td>80</td>
-                <td>450 &euro;</td>
-                <td>
-                  <a href="./iscrizione.html" class="btn-small">Iscriviti</a>
-                </td>
-              </tr>
-              <tr>
-                <td>React &amp; Frontend Architecture</td>
+                <th scope="row">Django</th>
+                <td>Backend</td>
                 <td>Avanzato</td>
-                <td>60</td>
-                <td>400 &euro;</td>
+                <td>0</td>
                 <td>
                   <button type="button" class="btn-small" disabled>
                     Esaurito
                   </button>
                 </td>
               </tr>
+              <tr>
+                <th scope="row">HTML</th>
+                <td>Frontend</td>
+                <td>Base</td>
+                <td>12</td>
+                <td>
+                  <a href="./iscrizione.html?corso=html" class="btn-small"
+                    >Iscriviti</a
+                  >
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">CSS</th>
+                <td>Frontend</td>
+                <td>Base</td>
+                <td>10</td>
+                <td>
+                  <a href="./iscrizione.html?corso=css" class="btn-small"
+                    >Iscriviti</a
+                  >
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Bootstrap</th>
+                <td>Frontend</td>
+                <td>Intermedio</td>
+                <td>3</td>
+                <td>
+                  <a href="./iscrizione.html?corso=bootstrap" class="btn-small"
+                    >Iscriviti</a
+                  >
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Tailwind CSS</th>
+                <td>Frontend</td>
+                <td>Intermedio</td>
+                <td>6</td>
+                <td>
+                  <a href="./iscrizione.html?corso=tailwind" class="btn-small"
+                    >Iscriviti</a
+                  >
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">JavaScript</th>
+                <td>Frontend</td>
+                <td>Intermedio</td>
+                <td>9</td>
+                <td>
+                  <a href="./iscrizione.html?corso=javascript" class="btn-small"
+                    >Iscriviti</a
+                  >
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">TypeScript</th>
+                <td>Frontend</td>
+                <td>Avanzato</td>
+                <td>0</td>
+                <td>
+                  <button type="button" class="btn-small" disabled>
+                    Esaurito
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">React</th>
+                <td>Frontend</td>
+                <td>Avanzato</td>
+                <td>4</td>
+                <td>
+                  <a href="./iscrizione.html?corso=react" class="btn-small"
+                    >Iscriviti</a
+                  >
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Next.js</th>
+                <td>Full stack</td>
+                <td>Avanzato</td>
+                <td>7</td>
+                <td>
+                  <a href="./iscrizione.html?corso=nextjs" class="btn-small"
+                    >Iscriviti</a
+                  >
+                </td>
+              </tr>
             </tbody>
+
             <tfoot>
               <tr>
-                <td colspan="2">Percorso Full Stack Completo</td>
-                <td>240 ore</td>
-                <td>1.200 &euro;</td>
-                <td>
-                  <a href="./iscrizione.html" class="btn-small">Pacchetto</a>
-                </td>
+                <td colspan="3">Totale posti liberi</td>
+                <td>64</td>
+                <td></td>
               </tr>
             </tfoot>
           </table>
         </section>
+
+        <section id="programma">
+          <header>
+            <h2>Cosa si impara</h2>
+          </header>
+
+          <ul>
+            <li>
+              Backend
+              <ul>
+                <li>Python e programmazione base</li>
+                <li>Flask e Django per creare applicazioni web</li>
+              </ul>
+            </li>
+            <li>
+              Frontend
+              <ul>
+                <li>HTML, CSS, Bootstrap e Tailwind</li>
+                <li>JavaScript, TypeScript e React</li>
+              </ul>
+            </li>
+            <li>
+              Full stack
+              <ul>
+                <li>Next.js per unire frontend e backend</li>
+              </ul>
+            </li>
+          </ul>
+        </section>
       </main>
 
       <aside>
-        <h2>Info rapide</h2>
-        <ul>
-          <li><a href="./iscrizione.html">Richiedi colloquio</a></li>
-          <li><a href="./index.html">Torna alla Home</a></li>
-        </ul>
+        <h2>In questa pagina</h2>
 
-        <h2>Requisiti</h2>
-        <dl>
-          <dt>PC / Laptop</dt>
-          <dd>Windows, macOS o Linux con VS Code installato.</dd>
-          <dt>Git &amp; GitHub</dt>
-          <dd>Account gratuito per consegnare gli esercizi.</dd>
-        </dl>
+        <ul>
+          <li><a href="#tabella">Catalogo corsi</a></li>
+          <li><a href="#programma">Cosa si impara</a></li>
+        </ul>
       </aside>
     </div>
 
     <footer class="site-footer">
       <section>
         <h2>Contatti</h2>
+
         <address>
           Via Esempio 1, 00100 Roma<br />
           <a href="mailto:info@example.com">info@example.com</a><br />
           <a href="tel:+390612345678">06 1234 5678</a>
         </address>
       </section>
+
       <p>&copy; 2026 Web Training. Tutti i diritti riservati.</p>
     </footer>
   </body>
