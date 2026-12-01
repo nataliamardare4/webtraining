@@ -1015,6 +1015,30 @@ blockquote {
 }
 
 /* ---------- RESPONSIVENESS MOBILE (UNICO BLOCCO SENZA CONFLITTI) ---------- */
+html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .layout,
+  main,
+  section {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .brand-lockup {
+    min-width: 0;
+    max-width: calc(100% - 52px);
+  }
+
+  .brand-wordmark {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
 @media (max-width: 600px) {
   html,
   body {
