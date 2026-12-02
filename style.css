@@ -1185,6 +1185,6 @@ textarea:required {
 /* ---------- ALLINEAMENTO SIDEBAR CON CARD "DATI PERSONALI" ---------- */
 @media (min-width: 601px) {
   .layout:has(form) > aside {
-    margin-top: 52px;
+    margin-top: 72px;
   }
 }
