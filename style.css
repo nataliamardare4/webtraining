@@ -1186,7 +1186,7 @@ textarea:required {
     gap: 10px;
   }
 }
-/* ---------- ALLINEAMENTO SIDEBAR CON CARD "DATI PERSONALI" ---------- */
+/* ---------- ALLINEAMENTO SIDEBAR SU DESKTOP/TABLET ---------- */
 @media (min-width: 601px) {
   .layout:has(form) > aside {
     margin-top: 72px;
@@ -1194,5 +1194,9 @@ textarea:required {
 
   .layout:has(table) > aside {
     margin-top: 48px;
+  }
+
+  .layout:has(.cards) > aside {
+    margin-top: 56px;
   }
 }
