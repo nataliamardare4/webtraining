@@ -19,6 +19,7 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 /* ---------- LOGO GRAFICO + WORDMARK ---------- */
 .brand-lockup {
   display: inline-flex;
@@ -127,6 +128,7 @@ blockquote {
   border-radius: 0 10px 10px 0;
   padding: 18px 22px;
   font-style: italic;
+  box-shadow: 0 8px 24px rgba(0, 245, 212, 0.08);
 }
 
 blockquote footer {
@@ -289,6 +291,13 @@ blockquote footer {
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
+.btn-small:hover {
+  background-color: rgba(0, 245, 212, 0.18);
+  color: #ffffff;
+  border-color: var(--accent-cyan);
+  text-decoration: none;
+}
+
 button.btn-small:disabled,
 .btn-small:disabled {
   background: transparent;
@@ -297,20 +306,6 @@ button.btn-small:disabled,
   border: 1px solid rgba(148, 163, 184, 0.18);
   box-shadow: none;
   filter: none;
-  cursor: not-allowed;
-}
-
-.btn-small:hover {
-  background-color: rgba(0, 245, 212, 0.18);
-  color: #ffffff;
-  border-color: var(--accent-cyan);
-  text-decoration: none;
-}
-
-.btn-small:disabled {
-  background-color: transparent;
-  color: #64748b;
-  border: 1px solid rgba(148, 163, 184, 0.18);
   cursor: not-allowed;
 }
 
@@ -324,6 +319,16 @@ button.btn-small:disabled,
   max-width: 1150px;
   margin: 40px auto;
   padding: 0 20px;
+}
+
+.layout:has(form) {
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.85fr);
+  align-items: start;
+  gap: 28px;
+}
+
+.layout:has(form) > main form {
+  max-width: 100%;
 }
 
 main section {
@@ -471,19 +476,16 @@ tfoot td {
 
 /* ---------- FORM ISCRIZIONE ---------- */
 form {
-  max-width: 650px;
-}
-
-input[type="date"] {
-  color-scheme: dark;
+  width: 100%;
+  max-width: 680px;
 }
 
 fieldset {
-  padding: 26px 32px;
-  margin-bottom: 28px;
+  padding: 24px 28px;
+  margin-bottom: 24px;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
-  border-radius: 14px;
+  border-radius: 12px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
 
@@ -500,38 +502,53 @@ legend {
 
 label {
   display: block;
-  margin: 18px 0 6px;
+  margin: 14px 0 6px;
   font-size: 0.95rem;
-  color: var(--text-secondary);
   font-weight: 500;
+  color: var(--text-primary);
 }
 
 fieldset legend + label {
-  margin-top: 8px;
+  margin-top: 6px;
 }
 
 fieldset p {
-  margin-top: 16px;
-  margin-bottom: 6px;
+  margin: 16px 0 6px;
   font-size: 0.95rem;
-  color: var(--text-secondary);
   font-weight: 500;
+  color: var(--text-primary);
 }
 
-input,
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
 select,
 textarea {
+  display: block;
   width: 100%;
   padding: 10px 12px;
   font-size: 1rem;
-  font-family: inherit;
+  font-family: var(--font-sans);
   color: var(--text-primary);
   background-color: var(--bg-elevated);
   border: 1px solid #475569;
-  border-radius: 4px;
+  border-radius: 6px;
 }
 
-input:focus,
+input[type="date"] {
+  color-scheme: dark;
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
 select:focus,
 textarea:focus {
   outline: none;
@@ -546,51 +563,65 @@ textarea:focus {
   margin-top: 8px;
 }
 
-.choice input {
+.choice input[type="radio"],
+.choice input[type="checkbox"] {
+  display: inline-block;
   width: auto;
+  margin: 0;
   flex-shrink: 0;
   accent-color: var(--accent-cyan);
+  cursor: pointer;
 }
 
 .choice label {
+  display: inline;
   margin: 0;
-  font-weight: normal;
+  font-weight: 400;
   color: var(--text-secondary);
   cursor: pointer;
 }
 
 fieldset .choice:last-child {
   margin-top: 18px;
-  padding-top: 12px;
+  padding-top: 14px;
   border-top: 1px solid var(--border-subtle);
 }
 
-button {
-  padding: 11px 22px;
+form button[type="submit"],
+form button[type="reset"] {
+  display: inline-block;
+  padding: 12px 24px;
   font-size: 1rem;
-  font-weight: bold;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 6px;
+  margin-right: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+form button[type="submit"] {
   color: #090d16;
   background: linear-gradient(135deg, var(--accent-cyan), var(--accent-blue));
   border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  margin-right: 10px;
+  box-shadow: 0 0 18px rgba(0, 245, 212, 0.28);
 }
 
-button:hover {
-  filter: brightness(1.1);
+form button[type="submit"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 24px rgba(0, 245, 212, 0.5);
 }
 
-button.btn-reset {
-  background: transparent;
+form button[type="reset"] {
   color: var(--text-secondary);
+  background-color: var(--bg-elevated);
   border: 1px solid #475569;
 }
 
-button.btn-reset:hover {
-  background-color: rgba(255, 255, 255, 0.08);
+form button[type="reset"]:hover {
   color: var(--text-primary);
-  filter: none;
+  border-color: var(--text-secondary);
 }
 
 /* ---------- FOOTER ---------- */
@@ -648,6 +679,18 @@ button.btn-reset:hover {
   color: var(--accent-cyan);
 }
 
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.footer-social h3 {
+  text-align: center;
+  width: 100%;
+}
+
 .footer-nav ul {
   list-style: none;
   margin: 0;
@@ -687,11 +730,11 @@ button.btn-reset:hover {
   outline-offset: 2px;
 }
 
-/* 3 pulsanti per riga su desktop */
 .social-links {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
+  width: 100%;
 }
 
 .social-links a {
@@ -722,7 +765,6 @@ button.btn-reset:hover {
   transform: translateY(-1px);
 }
 
-/* Linea divisoria a larghezza piena con contenuto centrato */
 .footer-bottom {
   width: 100%;
   border-top: 1px solid rgba(148, 163, 184, 0.14);
@@ -737,167 +779,6 @@ button.btn-reset:hover {
   margin: 0 auto;
 }
 
-@media (max-width: 900px) {
-  .footer-container {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .footer-social {
-    grid-column: 1 / -1;
-  }
-}
-
-/* ---------- PERFEZIONAMENTO FORM ISCRIZIONE ---------- */
-form {
-  width: 100%;
-  max-width: 680px;
-}
-
-fieldset {
-  padding: 24px 28px;
-  margin-bottom: 24px;
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: 12px;
-}
-
-legend {
-  padding: 4px 12px;
-  font-family: var(--font-mono);
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--accent-cyan);
-  background-color: var(--bg-elevated);
-  border: 1px solid var(--border-subtle);
-  border-radius: 6px;
-}
-
-label {
-  display: block;
-  margin: 14px 0 6px;
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: var(--text-primary);
-}
-
-fieldset legend + label {
-  margin-top: 6px;
-}
-
-fieldset p {
-  margin: 16px 0 6px;
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: var(--text-primary);
-}
-
-/* Campi a larghezza piena come nell'esempio del docente, con stile dark-tech */
-input[type="text"],
-input[type="email"],
-input[type="tel"],
-input[type="date"],
-select,
-textarea {
-  display: block;
-  width: 100%;
-  padding: 10px 12px;
-  font-size: 1rem;
-  font-family: var(--font-sans);
-  color: var(--text-primary);
-  background-color: var(--bg-elevated);
-  border: 1px solid #475569;
-  border-radius: 6px;
-}
-
-input[type="date"] {
-  color-scheme: dark;
-}
-
-textarea {
-  min-height: 110px;
-  resize: vertical;
-}
-
-input[type="text"]:focus,
-input[type="email"]:focus,
-input[type="tel"]:focus,
-input[type="date"]:focus,
-select:focus,
-textarea:focus {
-  outline: none;
-  border-color: var(--accent-cyan);
-  box-shadow: 0 0 0 2px rgba(0, 245, 212, 0.2);
-}
-
-/* Radio e checkbox affiancati alla propria label */
-.choice {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 8px;
-}
-
-.choice input[type="radio"],
-.choice input[type="checkbox"] {
-  display: inline-block;
-  width: auto;
-  margin: 0;
-  flex-shrink: 0;
-  accent-color: var(--accent-cyan);
-  cursor: pointer;
-}
-
-.choice label {
-  display: inline;
-  margin: 0;
-  font-weight: 400;
-  color: var(--text-secondary);
-  cursor: pointer;
-}
-
-fieldset .choice:last-child {
-  margin-top: 18px;
-  padding-top: 14px;
-  border-top: 1px solid var(--border-subtle);
-}
-
-/* Bottoni Invia e Annulla */
-form button[type="submit"],
-form button[type="reset"] {
-  display: inline-block;
-  padding: 12px 24px;
-  font-size: 1rem;
-  font-family: var(--font-sans);
-  font-weight: 700;
-  border-radius: 8px;
-  cursor: pointer;
-  margin-top: 6px;
-  margin-right: 12px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
-}
-
-form button[type="submit"] {
-  color: #090d16;
-  background: linear-gradient(135deg, var(--accent-cyan), var(--accent-blue));
-  border: none;
-  box-shadow: 0 0 18px rgba(0, 245, 212, 0.28);
-}
-
-form button[type="submit"]:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 0 24px rgba(0, 245, 212, 0.5);
-}
-
-form button[type="reset"] {
-  color: var(--text-secondary);
-  background-color: var(--bg-elevated);
-  border: 1px solid #475569;
-}
-
-form button[type="reset"]:hover {
-  color: var(--text-primary);
-  border-color: var(--text-secondary);
-}
 /* ---------- BADGE LIVELLI E DISPONIBILITÀ ---------- */
 .badge {
   display: inline-block;
@@ -938,22 +819,16 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Offset per la navbar sticky quando si salta a un'ancora (#tabella, #programma, #recensione) */
 section[id] {
   scroll-margin-top: 88px;
 }
 
-/* Sottile accento a sinistra sui campi obbligatori del form */
 input:required,
 select:required,
 textarea:required {
   border-left: 3px solid var(--accent-cyan);
 }
 
-/* Glow discreto sulla citazione per darle respiro come card in evidenza */
-blockquote {
-  box-shadow: 0 8px 24px rgba(0, 245, 212, 0.08);
-}
 /* ---------- MENU HAMBURGER (SOLO HTML + CSS) ---------- */
 .nav-toggle {
   display: none;
@@ -995,7 +870,8 @@ blockquote {
 
 /* ---------- RESPONSIVENESS TABLET ---------- */
 @media (max-width: 900px) {
-  .layout {
+  .layout,
+  .layout:has(form) {
     grid-template-columns: 1fr;
     gap: 24px;
     margin: 28px auto;
@@ -1012,36 +888,35 @@ blockquote {
   h1 {
     font-size: 2.1rem;
   }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .footer-brand p {
+    margin: 0 auto;
+  }
+
+  .footer-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .footer-nav ul {
+    align-items: center;
+  }
 }
 
 /* ---------- RESPONSIVENESS MOBILE (UNICO BLOCCO SENZA CONFLITTI) ---------- */
-html,
-  body {
-    max-width: 100%;
-    overflow-x: clip;
-  }
-
-  .layout,
-  main,
-  section {
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  .brand-lockup {
-    min-width: 0;
-    max-width: calc(100% - 52px);
-  }
-
-  .brand-wordmark {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-  
 @media (max-width: 600px) {
   html,
   body {
+    max-width: 100%;
+    overflow-x: clip;
     scroll-behavior: smooth;
     -webkit-overflow-scrolling: touch;
   }
@@ -1060,6 +935,13 @@ html,
     touch-action: manipulation;
   }
 
+  .layout,
+  main,
+  section {
+    min-width: 0;
+    max-width: 100%;
+  }
+
   .site-header {
     display: flex;
     flex-direction: row;
@@ -1073,7 +955,15 @@ html,
   }
 
   .brand-lockup {
+    min-width: 0;
+    max-width: calc(100% - 52px);
     margin-right: auto;
+  }
+
+  .brand-wordmark {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
   .hamburger {
@@ -1182,16 +1072,30 @@ html,
   .footer-container {
     grid-template-columns: 1fr;
     justify-items: center;
-    gap: 26px;
-    padding: 36px 18px 24px;
+    align-items: center;
+    gap: 24px;
+    padding: 32px 16px 22px;
+  }
+
+  .footer-brand,
+  .footer-nav,
+  .footer-social {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
   }
 
   .footer-brand p {
     margin: 0 auto;
+    max-width: 320px;
   }
 
   .footer-nav ul {
+    display: flex;
+    flex-direction: column;
     align-items: center;
+    gap: 8px;
   }
 
   .social-links {
@@ -1200,7 +1104,7 @@ html,
     justify-content: center;
     align-items: center;
     gap: 10px;
-    max-width: 100%;
+    max-width: 280px;
     margin: 0 auto;
   }
 
@@ -1228,6 +1132,7 @@ html,
     transform: none;
   }
 }
+
 /* ---------- MODALITÀ ORIZZONTALE / SCHERMO CORTO (LANDSCAPE) ---------- */
 @media (orientation: landscape) and (max-height: 520px) {
   .site-header {
