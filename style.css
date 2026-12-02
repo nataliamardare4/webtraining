@@ -1195,22 +1195,31 @@ html,
   }
 
   .social-links {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(120px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
     gap: 10px;
-    width: 100%;
-    max-width: 300px;
+    max-width: 100%;
     margin: 0 auto;
   }
 
   .social-links a {
+    display: inline-flex;
+    align-items: center;
     justify-content: center;
-    width: 100%;
-    padding: 9px 12px;
-    gap: 8px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border-radius: 10px;
+    font-size: 0;
+    line-height: 0;
+    gap: 0;
   }
 
   .social-links a svg {
+    width: 20px;
+    height: 20px;
     flex-shrink: 0;
   }
 
